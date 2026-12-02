@@ -25,4 +25,4 @@ Applied machine learning: principled treatment of uncertainty, model evaluation 
 
 Licence in computer science, software engineering option, CFI-CIRAS Brazzaville.
 
-Reach me at bikindoujoel@gmail.com.
+Reach me at admin@sni-cg.com.
